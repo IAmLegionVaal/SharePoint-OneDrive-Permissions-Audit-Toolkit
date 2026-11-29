@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "unique_permissions": false,
+      "parent_reviewed": false,
+      "broad_principal": true,
+      "external_sharing": null,
+      "item_scope_complete": false
+    }
+  ]
+}
