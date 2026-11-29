@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "tool_version": "0.1.0-beta.1",
+  "mode": "offline-evidence",
+  "as_of": "2030-01-01T00:00:00+00:00",
+  "results": [
+    {
+      "record_number": 1,
+      "findings": [
+        {
+          "code": "unknown_external_sharing",
+          "severity": "unknown",
+          "explanation": "Evidence not supplied."
+        },
+        {
+          "code": "inherited_scope_unreviewed",
+          "severity": "warning",
+          "explanation": "Follow the parent chain to the nearest unique permission boundary."
+        },
+        {
+          "code": "broad_access_review",
+          "severity": "warning",
+          "explanation": "Validate intended access and group expansion with the data owner."
+        },
+        {
+          "code": "partial_scope",
+          "severity": "unknown",
+          "explanation": "Item-level exceptions may exist; this is not an effective-access certification."
+        }
+      ]
+    }
+  ],
+  "limitations": "Evidence review only; no live validation or root-cause proof."
+}
